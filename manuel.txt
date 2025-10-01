@@ -1,0 +1,85 @@
+==================================================
+MANUEL D’UTILISATION – GESTION DE BIBLIOTHÈQUE
+==================================================
+
+Application : Gestion des livres
+Version : 1.0
+Développée par : Rodi Brian
+Technologies : C++ / Qt / SQLite
+Base de données : livres.db
+
+--------------------------------------------------
+A. Présentation de l’application
+--------------------------------------------------
+Cette application permet de gérer une petite bibliothèque :
+- Ajouter un livre (titre, auteur, catégorie, date).
+- Modifier un livre existant.
+- Supprimer un livre de la base.
+- Consulter la liste des livres disponibles.
+- Afficher les détails d’un livre sélectionné.
+- À propos et quitter via le menu.
+
+--------------------------------------------------
+B. Installation
+--------------------------------------------------
+1. Ouvrir le projet avec **Qt Creator**.
+2. Compiler le projet.
+3. Copier le fichier de base de données `livres.db` dans le dossier de l’exécutable.
+   - Si le fichier n’existe pas, créer la table suivante dans SQLite :
+
+     ```sql
+     CREATE TABLE livre (
+         id INTEGER PRIMARY KEY AUTOINCREMENT,
+         nom TEXT,
+         auteur TEXT,
+         categorie TEXT,
+         dateAjout TEXT
+     );
+     ```
+
+4. Lancer l’application.
+
+--------------------------------------------------
+C. Mode d’utilisation
+--------------------------------------------------
+1. **Ajouter un livre**
+   - Remplir le champ *Nom* (titre du livre).
+   - Remplir le champ *Auteur*.
+   - Choisir une catégorie.
+   - Sélectionner une date.
+   - Cliquer sur *Ajouter*.
+   - Le livre est enregistré dans la base.
+
+2. **Consulter les livres**
+   - Tous les livres apparaissent dans la liste centrale.
+   - Cliquer sur un livre pour afficher ses détails.
+
+3. **Modifier un livre**
+   - Sélectionner un livre dans la liste.
+   - Modifier les champs *Nom*, *Auteur* ou *Catégorie*.
+   - Cliquer sur *Modifier*.
+
+4. **Supprimer un livre**
+   - Sélectionner un livre dans la liste.
+   - Cliquer sur *Supprimer*.
+   - Le livre est retiré de la base.
+
+5. **À propos**
+   - Menu *A propos* → Affiche les informations du projet.
+
+6. **Quitter**
+   - Menu *Quitter* → Ferme l’application.
+
+--------------------------------------------------
+D. Notes techniques
+--------------------------------------------------
+- La base utilisée est SQLite (`livres.db`).
+- Les données sont stockées dans une seule table : `livre`.
+- Le champ *date* est stocké en texte (format Qt).
+- Vérifier que les champs sont remplis avant d’ajouter/modifier.
+
+--------------------------------------------------
+E. A propos
+--------------------------------------------------
+Cette application a été développée dans le cadre d’un projet académique (L3 MIA).  
+Elle illustre l’utilisation de Qt avec une base SQLite pour la gestion d’une bibliothèque.

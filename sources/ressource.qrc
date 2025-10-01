@@ -1,0 +1,20 @@
+<RCC>
+    <qresource prefix="/img">
+        <file>img/icons8_about_40px.png</file>
+        <file>img/icons8_export_48px.png</file>
+        <file>img/icons8_books_50px.png</file>
+        <file>img/icons8_books_emoji_48px.png</file>
+        <file>img/icons8_new_48px.png</file>
+        <file>img/icons8_remove_document_64px.png</file>
+        <file>img/bg_2.jpg</file>
+        <file>img/icons8_save_48px_1.png</file>
+        <file>img/images.jpeg</file>
+        <file>img/icons8_animation_50px.png</file>
+        <file>img/icons8_book_48px.png</file>
+        <file>img/icons8_categorize_64px.png</file>
+        <file>img/icons8_kitchen_48px.png</file>
+        <file>img/icons8_playlist_64px.png</file>
+        <file>img/icons8_art_prices_48px.png</file>
+        <file>img/icons8_edit_48px.png</file>
+    </qresource>
+</RCC>
